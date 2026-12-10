@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+runs/
+wandb/
+home_pose.json
+.DS_Store

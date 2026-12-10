@@ -1,0 +1,27 @@
+[project]
+name = "hello-robot-rl"
+version = "0.1.0"
+description = "The Hello World of RL on a real robot: an SO-101 learns to find a green dot in an hour"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "lerobot[feetech]>=0.6.1",
+    "pygame>=2.6",
+    # Reads the monitor's physical size, so the dot comes out 5 cm across.
+    "pyobjc-framework-Quartz; sys_platform == 'darwin'",
+]
+
+[project.optional-dependencies]
+wandb = ["wandb>=0.18"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.9"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
