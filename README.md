@@ -1,4 +1,4 @@
-# hello-robot-rl
+# Hello World of real robot RL
 
 The Hello World of reinforcement learning on a real robot. An SO-101 arm learns
 to point its wrist camera at a green dot on a monitor, from pixels, from scratch,
@@ -108,13 +108,13 @@ Almost none of it was the RL algorithm. In rough order of discovery:
 
 ## References
 
+- The reward and task: Yuan & Mahmood, [Asynchronous RL for Real-Time Control of Physical Robots](https://arxiv.org/abs/2203.12759), ICRA 2022
+- MaDi: Grooten et al., [Learning to Mask Distractions for Generalization in Visual Deep RL](https://arxiv.org/abs/2312.15339), AAMAS 2024
 - SAC: Haarnoja et al., [Soft Actor-Critic](https://arxiv.org/abs/1801.01290), ICML 2018
 - DrQ: Kostrikov et al., [Image Augmentation Is All You Need](https://arxiv.org/abs/2004.13649), ICLR 2021
 - SAC-AE: Yarats et al., [Improving Sample Efficiency in Model-Free RL from Images](https://arxiv.org/abs/1910.01741), AAAI 2021
 - Delta-orthogonal init: Xiao et al., [Dynamical Isometry and a Mean Field Theory of CNNs](https://arxiv.org/abs/1806.05393), ICML 2018
 - Spatial softmax: Levine et al., [End-to-End Training of Deep Visuomotor Policies](https://jmlr.org/papers/v17/15-522.html), JMLR 2016
-- The reward and task: Yuan & Mahmood, [Asynchronous RL for Real-Time Control of Physical Robots](https://arxiv.org/abs/2203.12759), ICRA 2022
-- MaDi: Grooten et al., [Learning to Mask Distractions for Generalization in Visual Deep RL](https://arxiv.org/abs/2312.15339), AAMAS 2024
 - LeRobot: Cadene et al., [LeRobot](https://arxiv.org/abs/2602.22818), ICLR 2026
 
 ## License
