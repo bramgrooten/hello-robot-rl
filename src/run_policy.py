@@ -1,6 +1,6 @@
 """Run a trained policy on the arm, without learning.
 
-    uv run run_policy.py checkpoints/pretrained.pt --port /dev/tty.usbmodemXXXX
+    uv run src/run_policy.py checkpoints/pretrained.pt --port /dev/tty.usbmodemXXXX
 
 Actions are the policy's mean (deterministic). The arm folds home between
 episodes and on exit.

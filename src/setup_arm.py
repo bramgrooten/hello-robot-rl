@@ -1,8 +1,8 @@
 """One-time setup, after calibrating the arm with LeRobot.
 
-    uv run setup_arm.py home   --port /dev/tty.usbmodemXXXX   # record the home pose
-    uv run setup_arm.py screen                                # check the dot's size
-    uv run setup_arm.py reward --port /dev/tty.usbmodemXXXX   # move it by hand, watch the reward
+    uv run src/setup_arm.py home   --port /dev/tty.usbmodemXXXX   # record the home pose
+    uv run src/setup_arm.py screen                                # check the dot's size
+    uv run src/setup_arm.py reward --port /dev/tty.usbmodemXXXX   # move it, watch the reward
 
 home: the torque goes off, you fold the arm into its rest pose with the wrist
 camera looking at the screen, and press Enter. Every episode starts here, so the

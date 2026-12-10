@@ -38,7 +38,7 @@ class Config:
     robot_id: str = "follower"      # the id you calibrated the arm under
     camera: int = 0                 # OpenCV index of the wrist camera
     camera_rotation: int = 180      # degrees clockwise; ours is mounted upside down
-    home_pose_path: str = "home_pose.json"  # written by `setup_arm.py home`
+    home_pose_path: str = "home_pose.json"  # written by `uv run src/setup_arm.py home`
 
     # --- screen ---
     display: int | None = None      # None picks the first external monitor
@@ -222,7 +222,7 @@ class ReachEnv(gym.Env):
             self._connect()
         path = Path(cfg.home_pose_path)
         if not path.is_file():
-            raise SystemExit(f"No {path}: record a home pose first with `setup_arm.py home`.")
+            raise SystemExit(f"No {path}: record one with `uv run src/setup_arm.py home`.")
         self.home = json.loads(path.read_text())
 
         n = len(cfg.controlled)

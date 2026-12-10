@@ -9,9 +9,9 @@ in about an hour. No simulator: every gradient step is paid for in robot time.
 How it came to work, and everything that broke along the way:
 [The Hello World of real robot RL](https://bramgrooten.nl/blog/hello-world-real-robot-rl) (blog post).
 
-About 950 lines of Python in five files:
+All the code is in `src/`, about 950 lines of Python:
 
-| file | what it does |
+| `src/` | what it does |
 |---|---|
 | `env.py` | the dot screen, the reward, and a Gymnasium env with the safety guards a real robot needs |
 | `sac.py` | Soft Actor-Critic from pixels: conv encoder, spatial softmax, replay buffer |
@@ -39,19 +39,19 @@ uv run lerobot-calibrate --robot.type=so101_follower --robot.port=PORT --robot.i
 Then, once:
 
 ```bash
-uv run setup_arm.py screen                # is the dot 5 cm across? if not, pass --screen-width-cm
-uv run setup_arm.py home --port PORT      # fold the arm by hand, camera facing the screen
-uv run setup_arm.py reward --port PORT    # move the arm by hand: reward rises near the dot
+uv run src/setup_arm.py screen                # is the dot 5 cm across? if not, pass --screen-width-cm
+uv run src/setup_arm.py home --port PORT      # fold the arm by hand, camera facing the screen
+uv run src/setup_arm.py reward --port PORT    # move the arm by hand: reward rises near the dot
 ```
 
 Every episode starts from the home pose, so pick one where the camera sees part
 of the screen. Check the wrist camera's orientation while you are at it
-(`camera_rotation` in `env.py`; ours is mounted upside down).
+(`camera_rotation` in `src/env.py`; ours is mounted upside down).
 
 ## Train
 
 ```bash
-uv run train.py --port PORT               # add --wandb to log to Weights & Biases
+uv run src/train.py --port PORT               # add --wandb to log to Weights & Biases
 ```
 
 100,000 control ticks, about 1.8 hours including resets. Most runs learn the
@@ -62,8 +62,8 @@ arm home. The best policy goes to `runs/seed0/best.pt`.
 ## Run a policy
 
 ```bash
-uv run run_policy.py runs/seed0/best.pt --port PORT
-uv run run_policy.py checkpoints/pretrained.pt --port PORT
+uv run src/run_policy.py runs/seed0/best.pt --port PORT
+uv run src/run_policy.py checkpoints/pretrained.pt --port PORT
 ```
 
 `checkpoints/pretrained.pt` averaged a return of 173 over 100 consecutive

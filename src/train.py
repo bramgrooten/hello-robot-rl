@@ -1,6 +1,6 @@
 """Train SAC on the real arm.
 
-    uv run train.py --port /dev/tty.usbmodemXXXX
+    uv run src/train.py --port /dev/tty.usbmodemXXXX
 
 100k control ticks take about 1.8 hours, resets included; most runs have learned
 the task within the first hour. Ctrl+C stops at any time: the arm folds home and
