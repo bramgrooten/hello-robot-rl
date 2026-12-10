@@ -7,7 +7,7 @@ in about an hour. No simulator: every gradient step is paid for in robot time.
 <p align="center"><img src="assets/reaching.gif" width="560" alt="The arm reaching for the green dot"></p>
 
 How it came to work, and everything that broke along the way:
-[The Hello World of real robot RL](https://bramgrooten.nl/blog/rl-on-a-real-robot-arm) (blog post).
+[The Hello World of real robot RL](https://bramgrooten.nl/blog/hello-world-real-robot-rl) (blog post).
 
 About 950 lines of Python in five files:
 
