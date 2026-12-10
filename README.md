@@ -7,7 +7,7 @@ in about an hour. No simulator: every gradient step is paid for in robot time.
 <p align="center"><img src="assets/reaching.gif" width="560" alt="The arm reaching for the green dot"></p>
 
 How it came to work, and everything that broke along the way:
-[The Hello World of real robot RL](https://bramgrooten.nl/blog/hello-world-real-robot-rl) (blog post).
+[The Hello World of real robot RL](https://bramgrooten.nl/blog/hello-world-of-real-robot-rl) (blog post).
 
 All the code is in `src/`, about 950 lines of Python:
 
@@ -114,7 +114,7 @@ Almost none of it was the RL algorithm. In rough order of discovery:
 - Delta-orthogonal init: Xiao et al., [Dynamical Isometry and a Mean Field Theory of CNNs](https://arxiv.org/abs/1806.05393), ICML 2018
 - Spatial softmax: Levine et al., [End-to-End Training of Deep Visuomotor Policies](https://jmlr.org/papers/v17/15-522.html), JMLR 2016
 - The reward and task: Yuan & Mahmood, [Asynchronous RL for Real-Time Control of Physical Robots](https://arxiv.org/abs/2203.12759), ICRA 2022
-- MaDi: [Learning to Mask Distractions for Generalization in Visual Deep RL](https://arxiv.org/abs/2312.15339), AAMAS 2024
+- MaDi: Grooten et al., [Learning to Mask Distractions for Generalization in Visual Deep RL](https://arxiv.org/abs/2312.15339), AAMAS 2024
 - LeRobot: Cadene et al., [LeRobot](https://arxiv.org/abs/2602.22818), ICLR 2026
 
 ## License
