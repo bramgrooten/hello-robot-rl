@@ -4,7 +4,10 @@ The Hello World of reinforcement learning on a real robot. An SO-101 arm learns
 to point its wrist camera at a green dot on a monitor, from pixels, from scratch,
 in about an hour. No simulator: every gradient step is paid for in robot time.
 
-<!-- TODO: link to the blog post and add the video -->
+<p align="center"><img src="assets/reaching.gif" width="560" alt="The arm reaching for the green dot"></p>
+
+How it came to work, and everything that broke along the way:
+[The Hello World of real robot RL](https://bramgrooten.nl/blog/rl-on-a-real-robot-arm) (blog post).
 
 About 950 lines of Python in five files:
 
@@ -113,3 +116,7 @@ Almost none of it was the RL algorithm. In rough order of discovery:
 - The reward and task: Yuan & Mahmood, [Asynchronous RL for Real-Time Control of Physical Robots](https://arxiv.org/abs/2203.12759), ICRA 2022
 - MaDi: [Learning to Mask Distractions for Generalization in Visual Deep RL](https://arxiv.org/abs/2312.15339), AAMAS 2024
 - LeRobot: Cadene et al., [LeRobot](https://arxiv.org/abs/2602.22818), ICLR 2026
+
+## License
+
+MIT
